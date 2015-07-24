@@ -1,4 +1,4 @@
-Together with the script, we provide the ZIP archive (1.8 GB) that contains exemplary input files for running the script: _Oxalis_ transcriptome and genome skim data as well as _Ricinus_ cpDNA and mtDNA reference.
+Together with the script, we provide the ZIP archive (1.8 GB) that contains exemplary input files for running the script: _Oxalis_ transcriptome and genome skim data as well as the _Ricinus_ cpDNA and mtDNA reference sequences.
 
 **The package contains**
 * input1_JHCN_Oxalis_corniculata_transcriptome_data.fa - transcriptome data
