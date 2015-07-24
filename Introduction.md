@@ -5,6 +5,7 @@
 * GitHub repository contains only basic scripts, not all files needed to run Sondovač - **get the [latest release](/V-Z/sondovac/releases) containing also all needed binaries and 3rd party software**.
 * Get separate package with [[Sample data|Sample-data]].
 * See [INSTALL](/V-Z/sondovac/blob/master/INSTALL) and [README](/V-Z/sondovac/blob/master/README) for information about installation and usage of Sondovač.
+
 # Notes
 * In case of problems, requests, questions, feel free to open [new issue](/V-Z/sondovac/issues).
 * Sondovač is currently tested on Linux distributions openSUSE and Ubuntu. Full support for Mac OS X and more Linux distributions will be added soon. Anyway, you can run it on any UNIX-based operating system.
