@@ -1,0 +1,2 @@
+***
+Sondovač is a script to create orthologous low-copy nuclear probes from transcriptome and genome skim data for target enrichment. When using Sondovač, pleas, cite Schmickl et al 2015. Start reading with [[Introduction]].
