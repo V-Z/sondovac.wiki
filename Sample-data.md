@@ -7,4 +7,4 @@ Together with the script, we provide the ZIP archive (1.8 GB) that contains exem
 * input4_J12_Oxalis_obtusa_genome_skim_data_R2.fastq - paired-end genome skim data, file 2
 * input5_Ricinus_communis_reference_mitochondrial_genome.fasta - mtDNA reference
 
-Download from ftp://botany.natur.cuni.cz/sondovac/sample_data.zip
+Download from https://github.com/V-Z/sondovac/releases/tag/sample-data
