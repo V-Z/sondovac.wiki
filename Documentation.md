@@ -3,4 +3,4 @@
 * [README](https://github.com/V-Z/sondovac/blob/master/README) describes basic usage of Sondovač (more details are in manual).
 * [LICENSE](https://github.com/V-Z/sondovac/blob/master/LICENSE) lists licenses used by Sondovač and related software. Open-source licenses are very permissive and allow further modifications and usage in another software.
 
-Those files are part of [releases](https://github.com/V-Z/sondovac/releases) of Sondovač.
+Those files are part of [releases](https://github.com/V-Z/sondovac/releases) of Sondovač. If you have any question or problem, report it via [GitHub issue system](https://github.com/V-Z/sondovac/issues).
