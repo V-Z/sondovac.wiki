@@ -6,9 +6,9 @@ Together with the script, we provide the ZIP archive (1.8 GB) that contains exem
 * input4_J12_Oxalis_obtusa_J12_genome_skim_data_R2.fastq - paired-end genome skim data, file 2 (parameter `-q`)
 * input5_Ricinus_communis_NC_015141_reference_mitochondrial_genome.fasta - mtDNA reference (parameter `-m`)
 
-The plastid and mitochondrial reference sequences were taken from GenBank (accessions NC_016736 and NC_015141).
+The plastid and mitochondrial reference sequences were taken from GenBank (accessions NC_016736 and NC_015141), for generation of the genome skim data see Schmickl et al. (2015).
 
-**The transcriptome input file is unpublished data from K.-S. W. Gane et al.**
+**The transcriptome input file is unpublished data from G. K.-S. Wong et al.**
 * input1_JHCN_Oxalis_corniculata_transcriptome_data.fa - transcriptome data (parameter `-f`)
 
 Data can be found under
@@ -20,7 +20,7 @@ Information about how to get access to data download is given in Matasci et al. 
 
 http://www.gigasciencejournal.com/content/3/1/17/
 
-Naim Matasci, Ling-Hong Hung, Zhixiang Yan, Eric J Carpenter, Norman J Wickett, Siavash Mirarab, Nam Nguyen, Tandy Warnow, Saravanaraj Ayyampalayam, Michael Barker, J Gordon Burleigh, Matthew A Gitzendanner, Eric Wafula, Joshua P Der, Claude W dePamphilis, Béatrice Roure, Hervé Philippe, Brad R Ruhfel, Nicholas W Miles, Sean W Graham, Sarah Mathews, Barbara Surek, Michael Melkonian, Douglas E Soltis, Pamela S Soltis, Carl Rothfels, Lisa Pokorny, Jonathan A Shaw, Lisa DeGironimo, Dennis W Stevenson, Juan Carlos Villarreal, Tao Chen, Toni M Kutchan, Megan Rolf, Regina S Baucom, Michael K Deyholos, Ram Samudrala, Zhijian Tian, Xiaolei Wu, Xiao Sun, Yong Zhang, Jun Wang, Jim Leebens-Mack and Gane Ka-Shu Wong (2014) Data access for the 1,000 Plants (1KP) project. GigaScience 3: 17.
+Matasci N, Hung L-H, Yan Z, Carpenter EJ, Wickett NJ, Mirarab S, Nguyen N, Warnow T, Ayyampalayam S, Barker M, Burleigh JG, Gitzendanner MA, Wafula E, Der JP, dePamphilis CW, Roure B, Philippe H, Ruhfel BR, Miles NW, Graham SW, Mathews S, Surek B, Melkonian M, Soltis DE, Soltis PS, Rothfels C, Pokorny L, Shaw JA, DeGironimo L, Stevenson DW, Villarreal JC, Chen T, Kutchan TM, Rolf M, Baucom RS, Deyholos MK, Samudrala R, Tian Z, Wu X, Sun X, Zhang Y, Wang J, Leebens-Mack J and Wong G K-S (2014) Data access for the 1,000 Plants (1KP) project. GigaScience 3:17.
 
 (See [README](https://github.com/V-Z/sondovac/blob/master/README) for explanation of command line parameters).
 
