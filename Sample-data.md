@@ -15,6 +15,7 @@ Data can be found under
 * http://www.onekp.com/
 * http://www.onekp.com/samples/list.php
 * http://www.onekp.com/samples/single.php?id=JHCN
+
 Information about how to get access to data download is given in Matasci et al. (2014).
 Naim Matasci, Ling-Hong Hung, Zhixiang Yan, Eric J Carpenter, Norman J Wickett, Siavash Mirarab, Nam Nguyen, Tandy Warnow, Saravanaraj Ayyampalayam, Michael Barker, J Gordon Burleigh, Matthew A Gitzendanner, Eric Wafula, Joshua P Der, Claude W dePamphilis, Béatrice Roure, Hervé Philippe, Brad R Ruhfel, Nicholas W Miles, Sean W Graham, Sarah Mathews, Barbara Surek, Michael Melkonian, Douglas E Soltis, Pamela S Soltis, Carl Rothfels, Lisa Pokorny, Jonathan A Shaw, Lisa DeGironimo, Dennis W Stevenson, Juan Carlos Villarreal, Tao Chen, Toni M Kutchan, Megan Rolf, Regina S Baucom, Michael K Deyholos, Ram Samudrala, Zhijian Tian, Xiaolei Wu, Xiao Sun, Yong Zhang, Jun Wang, Jim Leebens-Mack and Gane Ka-Shu Wong (2014) Data access for the 1,000 Plants (1KP) project. GigaScience 3: 17.
 
