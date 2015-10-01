@@ -6,7 +6,7 @@ Sondovač is written primarily in BASH, so that it is portable among operating s
 * GitHub repository contains only basic scripts, not all files needed to run Sondovač - **get the [latest release](/V-Z/sondovac/releases) containing also all needed binaries and 3rd party software**.
  * Currently, latest release is [v0.6-alpha](https://github.com/V-Z/sondovac/releases/download/v0.6-alpha/sondovac-0.6-alpha.zip).
 * Get separate package with [[sample data|Sample-data]].
-* See [INSTALL](/V-Z/sondovac/blob/master/INSTALL) and [README](/V-Z/sondovac/blob/master/README) for information about installation and usage of Sondovač.
+* See [[documentation|Documentation]] for information about installation and usage of Sondovač.
 
 # Notes
 * In case of problems, requests, questions, feel free to open [new issue](/V-Z/sondovac/issues).
