@@ -6,7 +6,7 @@ Together with the script, we provide the ZIP archive (1.8 GB) that contains exem
 * input4_J12_Oxalis_obtusa_J12_genome_skim_data_R2.fastq - paired-end genome skim data, file 2 (parameter `-q`)
 * input5_Ricinus_communis_NC_015141_reference_mitochondrial_genome.fasta - mtDNA reference (parameter `-m`)
 
-The plastid and mitochondrial reference sequences were taken from GenBank: accession NC_016736 is the cpDNA reference and NC_015141 is the mtDNA reference.
+The plastid and mitochondrial reference sequences were taken from GenBank (accessions NC_016736 and NC_015141).
 
 **The transcriptome input file is unpublished data from K.-S. W. Gane et al.**
 * input1_JHCN_Oxalis_corniculata_transcriptome_data.fa - transcriptome data (parameter `-f`)
