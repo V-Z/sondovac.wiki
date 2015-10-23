@@ -7,8 +7,7 @@ Together with the script, we provide the ZIP archive (1.8 GB) that contains exem
 * input4_J12_Oxalis_obtusa_J12_genome_skim_data_R2.fastq - paired-end genome skim data, file 2 (parameter `-q`)
 * input5_Ricinus_communis_reference_mitochondrial_genome.fasta - mtDNA reference (parameter `-m`), GenBank reference number [NC_015141](http://www.ncbi.nlm.nih.gov/nuccore/323649872/)
 
-**The transcriptome input file is unpublished data from G. K.-S. Wong et al.**
-* JHCN_Oxalis_corniculata_transcriptome_data.fa - transcriptome data (parameter `-f`)
+**The transcriptome input file is unpublished data from G. K.-S. Wong et al.** (hopefully it will be published soon). When the data became public, we will post them here. Data can be now found under
 
 Data can be found under
 * http://www.onekp.com/
