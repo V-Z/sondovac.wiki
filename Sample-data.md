@@ -1,13 +1,14 @@
 Together with the script, we provide the ZIP archive (1.8 GB) that contains exemplary input files for running the script: _Oxalis_ genome skim data as well as the _Ricinus_ cpDNA and mtDNA reference sequences. For generation of the genome skim data see Schmickl et al. (2015) - currently under review.
 
 **The package contains**
+* input1_JHCN_Oxalis_corniculata_transcriptome_data-unique_transcripts.fa - reduced data of file JHCN_Oxalis_corniculata_transcriptome_data.fa (only unique transcripts) kindly provided by Prof. Soltis (parameter `-f`). See below for information how to get full dataset.
 * input2_Ricinus_communis_reference_plastid_genome.fsa - cpDNA reference (parameter `-c`), GenBank reference number [NC_016736](http://www.ncbi.nlm.nih.gov/nuccore/372450118/)
 * input3_J12_Oxalis_obtusa_J12_genome_skim_data_R1.fastq - paired-end genome skim data, file 1 (parameter `-t`)
 * input4_J12_Oxalis_obtusa_J12_genome_skim_data_R2.fastq - paired-end genome skim data, file 2 (parameter `-q`)
 * input5_Ricinus_communis_reference_mitochondrial_genome.fasta - mtDNA reference (parameter `-m`), GenBank reference number [NC_015141](http://www.ncbi.nlm.nih.gov/nuccore/323649872/)
 
 **The transcriptome input file is unpublished data from G. K.-S. Wong et al.**
-* input1_JHCN_Oxalis_corniculata_transcriptome_data.fa - transcriptome data (parameter `-f`)
+* JHCN_Oxalis_corniculata_transcriptome_data.fa - transcriptome data (parameter `-f`)
 
 Data can be found under
 * http://www.onekp.com/
