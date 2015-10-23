@@ -4,7 +4,7 @@
 Sondovač is written primarily in BASH, so that it is portable among operating system (any UNIX-based operating system - Linux, Mac OS X and more - is equipped with BASH and it can be installed into Windows), although only selected Linux distributions and Mac OS X are fully tested and supported.
 # How to obtain Sondovač
 * GitHub repository contains only basic scripts, not all files needed to run Sondovač - **get the [latest release](/V-Z/sondovac/releases) containing also all needed binaries and 3rd party software**.
- * Currently, latest release is [v0.8-alpha](https://github.com/V-Z/sondovac/releases/download/v0.8-alpha/sondovac-0.8-alpha.zip).
+ * Currently, latest release is [v0.9-beta](https://github.com/V-Z/sondovac/releases/download/v0.9-beta/sondovac-0.9-beta.zip).
 * Get separate package with [[sample data|Sample-data]].
 * See [[documentation|Documentation]] for information about installation and usage of Sondovač.
 
