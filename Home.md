@@ -10,4 +10,4 @@ Sondovač is written primarily in BASH, so that it is portable among operating s
 
 # Notes
 * In case of problems, requests, questions, feel free to open [new issue](/V-Z/sondovac/issues).
-* Sondovač is currently tested on major Linux distributions and Mac OS X (see [README](https://github.com/V-Z/sondovac/blob/master/README) or [manual](https://github.com/V-Z/sondovac/blob/master/manual/sondovac_manual.pdf) for details). Anyway, you can run it on any [UNIX-based](https://en.wikipedia.org/wiki/Unix-like) operating system.
+* Sondovač is currently tested on major Linux distributions and Mac OS X (see [README](https://github.com/V-Z/sondovac/blob/master/README) or [manual](https://github.com/V-Z/sondovac/blob/master/manual/sondovac_manual.pdf) for details). Anyway, you can run it on any UNIX-based operating system.
