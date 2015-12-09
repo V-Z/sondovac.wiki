@@ -1,7 +1,7 @@
 Together with the script, we provide the ZIP archive (1.8 GB) that contains exemplary input files for running the script: _Oxalis_ genome skim data as well as the _Ricinus_ cpDNA and mtDNA reference sequences. For generation of the genome skim data see Schmickl et al. (2016).
 
 **The package contains**
-* _Oxalis_ _corniculata_ transcriptome (parameter `-f`). See below for information about how to obtain this dataset.
+* NOT: _Oxalis_ _corniculata_ transcriptome (parameter `-f`). See below for information about how to obtain this dataset.
 * input2_Ricinus_communis_reference_plastid_genome.fsa - cpDNA reference (parameter `-c`), GenBank reference number [NC_016736](http://www.ncbi.nlm.nih.gov/nuccore/372450118/)
 * input3_J12_Oxalis_obtusa_J12_genome_skim_data_R1.fastq - paired-end genome skim data, file 1 (parameter `-t`)
 * input4_J12_Oxalis_obtusa_J12_genome_skim_data_R2.fastq - paired-end genome skim data, file 2 (parameter `-q`)
