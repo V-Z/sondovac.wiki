@@ -1,4 +1,4 @@
-Together with the script, we provide the ZIP archive (1.8 GB) that contains exemplary input files for running the script: _Oxalis_ genome skim data as well as the _Ricinus_ cpDNA and mtDNA reference sequences. For generation of the genome skim data see Schmickl et al. (2016).
+Together with the script, we provide the ZIP archive (1.8 GB) that contains exemplary input files for running the script: _Oxalis_ genome skim data as well as the _Ricinus_ cpDNA and mtDNA reference sequences. For generation of the genome skim data see [Schmickl et al. (2016)](http://onlinelibrary.wiley.com/doi/10.1111/1755-0998.12487/abstract).
 
 **The package contains**
 * input1_JHCN_Oxalis_corniculata_transcriptome_data.fa - _Oxalis_ _corniculata_ transcriptome (parameter `-f`).
