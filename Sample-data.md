@@ -9,9 +9,10 @@ Together with the script, we provide the ZIP archive (1.8 GB) that contains exem
 
 **The transcriptome input file is unpublished data from G. K.-S. Wong et al.** As soon as the data will be published, we will post them here. Data can now be found under
 
-* http://www.onekp.com/
-* http://www.onekp.com/samples/list.php
+* http://www.onekp.com/ (Information about 1kP project)
+* http://www.onekp.com/samples/list.php (Search for `JHCN`)
 * http://www.onekp.com/samples/single.php?id=JHCN
+* http://www.onekp.com/public_data.html (Search for `JHCN` and download `JHCN-SOAPdenovo-Trans-assembly.fa.bz2`)
 
 The transcriptome FASTA file used for the probe design is named `JHCN-SOAPdenovo-Trans-assembly.dnas.out` and can be found under `JHCN/Assembly/JHCN-SOAPdenovo-Trans-translated/`.
 
