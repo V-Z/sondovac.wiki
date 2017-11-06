@@ -1,4 +1,4 @@
-Together with the script, we provide the ZIP archive (1.8 GB) that contains exemplary input files for running the script: _Oxalis_ genome skim data as well as the _Ricinus_ cpDNA and mtDNA reference sequences. For generation of the genome skim data see [Schmickl et al. (2016)](http://onlinelibrary.wiley.com/doi/10.1111/1755-0998.12487/abstract).
+Together with the script, we provide the ZIP archive (1.8 GB) that contains exemplary input files for running the script: _Oxalis_ genome skim data and transcriptome as well as the _Ricinus_ cpDNA and mtDNA reference sequences. For generation of the genome skim data see [Schmickl et al. (2016)](http://onlinelibrary.wiley.com/doi/10.1111/1755-0998.12487/abstract).
 
 **The package contains**
 * input1_JHCN_Oxalis_corniculata_transcriptome_data.fa - _Oxalis_ _corniculata_ transcriptome (parameter `-f`).
@@ -7,7 +7,7 @@ Together with the script, we provide the ZIP archive (1.8 GB) that contains exem
 * input4_J12_Oxalis_obtusa_J12_genome_skim_data_R2.fastq - paired-end genome skim data, file 2 (parameter `-q`).
 * input5_Ricinus_communis_reference_mitochondrial_genome.fasta - mtDNA reference (parameter `-m`), GenBank reference number [NC_015141](http://www.ncbi.nlm.nih.gov/nuccore/323649872/).
 
-**The transcriptome input file is unpublished data from G. K.-S. Wong et al.** As soon as the data will be published, we will post them here. Data can now be found under
+**The transcriptome input file is unpublished data from G. K.-S. Wong et al.** Data can be also found under
 
 * http://www.onekp.com/ (Information about 1kP project)
 * http://www.onekp.com/samples/list.php (Search for `JHCN`)
